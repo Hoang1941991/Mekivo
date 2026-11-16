@@ -1,4 +1,4 @@
-export default function Classes() {
+export default function Classroom() {
   return (
     <section>
       <h1>Lớp học</h1>
