@@ -1,6 +1,8 @@
 
 import { NavLink, Link, Outlet } from 'react-router-dom';
 
+import '../../styles/lms.css';
+
 const menuItems = [
   { to: '/dashboard', label: 'Tổng quan', icon: '▦', end: true },
   { to: '/my-courses', label: 'Khóa học của tôi', icon: '▣' },

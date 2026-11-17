@@ -1,12 +1,13 @@
 
 import { Outlet } from 'react-router-dom';
 
+import '../../styles/public.css';
 import Header from './Header';
-import Footer from './PublicFooter';
+import Footer from './Footer';
 
 export default function Layout() {
   return (
-    <div className="site-shell">
+    <div className="public-layout">
 
       {/* Phần đầu website */}
       <Header />

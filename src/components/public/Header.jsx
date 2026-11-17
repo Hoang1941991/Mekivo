@@ -3,7 +3,7 @@ import { NavLink, Link } from 'react-router-dom';
 
 // Danh sách các mục trên thanh điều hướng
 const tabs = [
-  { to: '/', label: 'Trang chủ', end: true },
+  { to: '/gioi-thieu', label: 'Trang chủ', end: true },
   { to: '/khoa-hoc', label: 'Khóa học' },
   { to: '/khoa-hoc?category=robot-iot', label: 'Bộ robot và IoT' },
   { to: '/khoa-hoc?category=lap-trinh', label: 'Phần mềm lập trình' },
@@ -29,7 +29,8 @@ export default function Header() {
         <div className="auth-actions">
           <Link
             className="button button-outline"
-            to="/dang-nhap"
+            //to="/dang-nhap"
+            to="/"
           >
             Đăng nhập
           </Link>

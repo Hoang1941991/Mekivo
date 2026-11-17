@@ -1,0 +1,176 @@
+
+/* =================================
+   MEKIVO - PUBLIC WEBSITE
+================================= */
+
+.public-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+}
+
+.public-layout .site-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.public-layout .site-header {
+  width: 100%;
+  background: #ffffff;
+}
+
+.public-layout .header-main {
+  min-height: 90px;
+  padding: 15px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.public-layout .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #202b59;
+  text-decoration: none;
+}
+
+.public-layout .brand-mark {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: #ffc83d;
+  color: #202b59;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.public-layout .brand-name {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.public-layout .brand-name strong {
+  color: #405cf5;
+}
+
+.public-layout .auth-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.public-layout .button {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  padding: 11px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.public-layout .button-outline {
+  border: 1px solid #405cf5;
+  color: #405cf5;
+  background: #ffffff;
+}
+
+.public-layout .button-primary {
+  border: 1px solid #405cf5;
+  color: #ffffff;
+  background: #405cf5;
+}
+
+.public-layout .button:hover {
+  transform: translateY(-2px);
+}
+
+/* Navigation */
+
+.public-layout .main-nav {
+  background: #3930a9;
+}
+
+.public-layout .nav-inner {
+  min-height: 55px;
+  padding: 7px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.public-layout .nav-link {
+  padding: 10px 17px;
+  border-radius: 25px;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  white-space: nowrap;
+  transition: 0.2s ease;
+}
+
+.public-layout .nav-link:hover,
+.public-layout .nav-link.active {
+  color: #3930a9;
+  background: #ffc83d;
+}
+
+/* Main content */
+
+.public-layout .page-content {
+  flex: 1;
+  width: 100%;
+}
+
+/* Footer */
+
+.public-layout .site-footer {
+  padding: 18px 5%;
+  background: #292477;
+  color: #ffffff;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .public-layout .header-main {
+    padding: 14px 16px;
+  }
+
+  .public-layout .brand-name {
+    font-size: 19px;
+  }
+
+  .public-layout .brand-mark {
+    width: 42px;
+    height: 42px;
+  }
+
+  .public-layout .auth-actions {
+    gap: 6px;
+  }
+
+  .public-layout .button {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .public-layout .nav-inner {
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .public-layout .nav-link {
+    padding: 9px 12px;
+    font-size: 13px;
+  }
+}
