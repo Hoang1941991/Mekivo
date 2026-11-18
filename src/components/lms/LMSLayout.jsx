@@ -17,15 +17,17 @@ export default function LMSLayout() {
     <div className="lms-layout">
 
       <aside className="lms-sidebar">
-
+        <Link to="/gioi-thieu" >
         <div className="lms-brand">
-          <div className="lms-brand-icon">M</div>
-          <div>
-            <strong>Mekivo Academy</strong>
-            <small>NỀN TẢNG HỌC TẬP LMS</small>
-          </div>
+          
+            <div className="lms-brand-icon">M</div>
+            <div>
+              <strong>Mekivo Academy</strong>
+              <small>NỀN TẢNG HỌC TẬP LMS</small>
+            </div>
         </div>
-
+        </Link>
+        
         <div className="sidebar-section">
           <small>HỌC TẬP</small>
 
@@ -53,9 +55,9 @@ export default function LMSLayout() {
       <div className="lms-main">
 
         <header className="lms-topbar">
-          <Link to="/gioi-thieu" className="public-tab">
-            Trang giới thiệu
-          </Link>
+          <div>
+            LMS - Learning Management System
+          </div>
 
           <div className="lms-user">
             <span>🔔</span>
