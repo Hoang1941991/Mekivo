@@ -17,8 +17,7 @@ export default function Header() {
         </Link>
 
         <div className="auth-actions">
-          {/* TẠM THỜI: vào thẳng LMS, sau này thay bằng đăng nhập thật */}
-          <Link className="button button-outline" href="/dashboard">
+          <Link className="button button-outline" href="/dang-nhap">
             Đăng nhập
           </Link>
 

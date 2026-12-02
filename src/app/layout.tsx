@@ -4,6 +4,8 @@ import type { ReactNode } from 'react'
 import '@/styles/global.css'
 import '@/styles/public.css'
 import '@/styles/lms.css'
+import '@/styles/auth.css'
+import '@/styles/responsive.css' // đặt sau cùng để ghi đè đúng thứ tự
 
 export const metadata: Metadata = {
   title: {

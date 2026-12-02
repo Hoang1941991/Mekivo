@@ -1,0 +1,434 @@
+/* =================================
+   MEKIVO - ĐĂNG NHẬP / ĐĂNG KÝ
+================================= */
+
+.auth-page {
+  min-height: calc(100vh - 150px);
+  padding: 40px 16px 56px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  background: linear-gradient(180deg, #e8f0ff 0%, #f6f9ff 100%);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 440px;
+  padding: 32px 28px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #d6e0f5;
+  box-shadow: 0 10px 30px rgba(57, 48, 169, 0.1);
+  color: #202b59;
+}
+
+.auth-card-wide {
+  max-width: 560px;
+}
+
+.auth-title {
+  margin: 0 0 6px;
+  font-size: 26px;
+  line-height: 1.25;
+}
+
+.auth-subtitle {
+  margin: 0 0 22px;
+  color: #5b6685;
+  font-size: 14px;
+}
+
+/* ===== Form ===== */
+
+.auth-field {
+  margin-bottom: 16px;
+  min-width: 0;
+}
+
+.auth-label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.auth-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 14px;
+  border: 1px solid #c3cde6;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #202b59;
+  font-size: 16px; /* 16px để iPhone không tự phóng to khi nhập */
+}
+
+.auth-input::placeholder {
+  color: #9aa4c0;
+}
+
+.auth-input:focus-visible,
+.auth-submit:focus-visible,
+.auth-secondary:focus-visible,
+.auth-toggle:focus-visible,
+.auth-role:focus-visible,
+.auth-link-button:focus-visible {
+  outline: 3px solid rgba(64, 92, 245, 0.35);
+  outline-offset: 1px;
+  border-color: #405cf5;
+}
+
+.auth-input.is-invalid {
+  border-color: #d93a3a;
+  background: #fff8f8;
+}
+
+.auth-otp {
+  letter-spacing: 8px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.auth-hint,
+.auth-error {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+}
+
+.auth-hint {
+  color: #5b6685;
+}
+
+.auth-error {
+  color: #c02626;
+}
+
+.auth-alert {
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  border: 1px solid #f0b4b4;
+  border-radius: 12px;
+  background: #fff1f1;
+  color: #a31f1f;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.auth-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+/* Ô mật khẩu có nút Hiện/Ẩn */
+
+.auth-password {
+  position: relative;
+}
+
+.auth-password .auth-input {
+  padding-right: 62px;
+}
+
+.auth-toggle {
+  position: absolute;
+  top: 50%;
+  right: 6px;
+  transform: translateY(-50%);
+  min-width: 48px;
+  min-height: 36px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: #405cf5;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Chọn vai trò */
+
+.auth-roles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.auth-role {
+  min-height: 78px;
+  padding: 10px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 2px solid #d6e0f5;
+  border-radius: 14px;
+  background: #ffffff;
+  color: #202b59;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-role-icon {
+  font-size: 24px;
+  line-height: 1;
+}
+
+.auth-role:hover {
+  border-color: #9fb0f5;
+}
+
+.auth-role.is-active {
+  border-color: #405cf5;
+  background: #fff6d9;
+}
+
+/* Hộp đồng ý điều khoản */
+
+.auth-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 14px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.auth-check input {
+  width: 20px;
+  height: 20px;
+  margin: 1px 0 0;
+  flex-shrink: 0;
+  accent-color: #405cf5;
+}
+
+/* ===== Nút ===== */
+
+.auth-submit {
+  width: 100%;
+  min-height: 48px;
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 28px;
+  background: #405cf5;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-submit:hover:not(:disabled) {
+  background: #3349d4;
+}
+
+.auth-submit:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.auth-submit-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 22px;
+  text-decoration: none;
+}
+
+.auth-secondary {
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 1px solid #405cf5;
+  border-radius: 28px;
+  background: #ffffff;
+  color: #405cf5;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.auth-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.auth-actions .auth-submit {
+  flex: 1;
+}
+
+.auth-link-button {
+  padding: 4px 2px;
+  border: 0;
+  background: transparent;
+  color: #405cf5;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.auth-switch {
+  margin: 22px 0 0;
+  text-align: center;
+  font-size: 14px;
+  color: #5b6685;
+}
+
+.auth-switch a {
+  color: #405cf5;
+  font-weight: 700;
+}
+
+.auth-demo {
+  margin-top: 18px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-radius: 12px;
+  background: #fff6d9;
+  font-size: 13px;
+}
+
+/* ===== Các bước ===== */
+
+.auth-steps {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.auth-step {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  color: #8792b3;
+  font-size: 13px;
+  text-align: center;
+}
+
+.auth-step:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: calc(50% + 20px);
+  width: calc(100% - 40px);
+  height: 2px;
+  background: #d6e0f5;
+}
+
+.auth-step.done:not(:last-child)::after {
+  background: #405cf5;
+}
+
+.auth-step-dot {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  border: 2px solid #d6e0f5;
+  background: #ffffff;
+  font-weight: 700;
+}
+
+.auth-step.current {
+  color: #202b59;
+  font-weight: 700;
+}
+
+.auth-step.current .auth-step-dot {
+  border-color: #ffc83d;
+  background: #ffc83d;
+}
+
+.auth-step.done .auth-step-dot {
+  border-color: #405cf5;
+  background: #405cf5;
+  color: #ffffff;
+}
+
+.auth-step-title {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.auth-step-text {
+  margin: 0 0 18px;
+  color: #4a5577;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* ===== Hoàn tất ===== */
+
+.auth-done {
+  text-align: center;
+  padding: 8px 0 0;
+}
+
+.auth-done-icon {
+  width: 64px;
+  height: 64px;
+  margin: 0 auto 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #ffc83d;
+  font-size: 30px;
+  font-weight: 800;
+}
+
+/* ===== Điện thoại ===== */
+
+@media (max-width: 520px) {
+  .auth-page {
+    padding: 20px 12px 40px;
+  }
+
+  .auth-card {
+    padding: 24px 18px;
+    border-radius: 16px;
+  }
+
+  .auth-title {
+    font-size: 22px;
+  }
+
+  .auth-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .auth-roles {
+    gap: 8px;
+  }
+
+  .auth-role {
+    font-size: 13px;
+  }
+
+  .auth-actions {
+    flex-direction: column-reverse;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
