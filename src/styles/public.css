@@ -1,176 +1,135 @@
-
 /* =================================
-   MEKIVO - PUBLIC WEBSITE
+   STEM EDU – WEBSITE CÔNG KHAI
 ================================= */
 
 .public-layout {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  background: #ffffff;
+  background: #fff;
 }
 
-.public-layout .site-shell {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-.public-layout .site-header {
-  width: 100%;
-  background: #ffffff;
-}
+/* ===== HEADER ===== */
+.public-layout .site-header { background: #fff; position: sticky; top: 0; z-index: 30; box-shadow: 0 3px 14px rgba(27,63,160,.08); }
 
 .public-layout .header-main {
-  min-height: 90px;
-  padding: 15px 5%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; padding: 8px 5%;
 }
 
-.public-layout .brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: #202b59;
-  text-decoration: none;
-}
+.public-layout .brand { display: block; line-height: 0; }
+.public-layout .brand img { height: 70px; width: auto; }
 
-.public-layout .brand-mark {
-  width: 52px;
-  height: 52px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 14px;
-  background: #ffc83d;
-  color: #202b59;
-  font-size: 28px;
-  font-weight: 800;
-}
+.public-layout .auth-actions { display: flex; align-items: center; gap: 10px; }
+.public-layout .auth-actions .btn { padding: 10px 22px; }
 
-.public-layout .brand-name {
-  font-size: 25px;
-  font-weight: 700;
-}
-
-.public-layout .brand-name strong {
-  color: #405cf5;
-}
-
-.public-layout .auth-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.public-layout .button {
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  padding: 11px 22px;
-  border-radius: 25px;
-  text-decoration: none;
-  font-size: 14px;
-  font-weight: 600;
-  transition: 0.2s ease;
-}
-
-.public-layout .button-outline {
-  border: 1px solid #405cf5;
-  color: #405cf5;
-  background: #ffffff;
-}
-
-.public-layout .button-primary {
-  border: 1px solid #405cf5;
-  color: #ffffff;
-  background: #405cf5;
-}
-
-.public-layout .button:hover {
-  transform: translateY(-2px);
-}
-
-/* Navigation */
-
+/* ===== THANH ĐIỀU HƯỚNG ===== */
 .public-layout .main-nav {
-  background: #3930a9;
+  background: linear-gradient(90deg, var(--blue-dark), var(--blue));
+  border-top: 3px solid var(--yellow);
 }
-
 .public-layout .nav-inner {
-  min-height: 55px;
-  padding: 7px 5%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 10px;
+  display: flex; align-items: center; justify-content: center;
+  gap: 8px; padding: 8px 5%;
 }
-
 .public-layout .nav-link {
-  padding: 10px 17px;
-  border-radius: 25px;
-  color: #ffffff;
-  text-decoration: none;
-  font-size: 14px;
-  white-space: nowrap;
-  transition: 0.2s ease;
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 8px 18px; border-radius: 999px;
+  color: #fff; text-decoration: none; font-weight: 800; font-size: 15px; white-space: nowrap;
+  transition: background .15s ease, transform .15s ease;
 }
+.public-layout .nav-link:hover { background: rgba(255,255,255,.18); transform: translateY(-1px); }
+.public-layout .nav-link.active { background: var(--yellow); color: var(--navy); box-shadow: 0 3px 0 rgba(0,0,0,.18); }
 
-.public-layout .nav-link:hover,
-.public-layout .nav-link.active {
-  color: #3930a9;
-  background: #ffc83d;
+.public-layout .page-content { flex: 1; width: 100%; background: var(--bg); }
+
+/* ===== HERO TRANG CHỦ ===== */
+.hero {
+  position: relative; overflow: hidden;
+  padding: 56px 5% 72px;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(92,208,255,.35), transparent 40%),
+    radial-gradient(circle at 90% 80%, rgba(255,194,46,.3), transparent 38%),
+    linear-gradient(135deg, #1b3fa0 0%, #2f8cf5 100%);
+  color: #fff;
 }
-
-/* Main content */
-
-.public-layout .page-content {
-  flex: 1;
-  width: 100%;
+.hero-inner {
+  max-width: 1180px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.1fr .9fr; gap: 32px; align-items: center;
 }
+.hero-badge {
+  display: inline-block; padding: 6px 16px; margin-bottom: 14px;
+  background: rgba(255,255,255,.18); border: 2px solid rgba(255,255,255,.5);
+  border-radius: 999px; font-weight: 800; font-size: 14px;
+}
+.hero h1 { font-size: clamp(30px, 4.6vw, 52px); }
+.hero h1 em { font-style: normal; color: var(--yellow); }
+.hero p { font-size: 18px; max-width: 520px; margin: 0 0 24px; color: #eaf3ff; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hero .btn-outline { background: transparent; color: #fff; border-color: #fff; }
 
-/* Footer */
+.hero-art { display: flex; justify-content: center; }
+.hero-art img { width: 100%; max-width: 480px; filter: drop-shadow(0 12px 18px rgba(0,0,0,.25)); animation: bob 4s ease-in-out infinite; }
+@keyframes bob { 50% { transform: translateY(-8px); } }
 
+.hero-wave { position: absolute; left: 0; right: 0; bottom: -1px; line-height: 0; }
+.hero-wave svg { width: 100%; height: 40px; display: block; }
+
+/* ===== KHỐI NỘI DUNG ===== */
+.section { max-width: 1180px; margin: 0 auto; padding: 44px 5%; }
+.section-title { text-align: center; font-size: clamp(24px, 3vw, 34px); color: var(--blue-dark); }
+.section-sub { text-align: center; color: var(--muted); margin: 0 auto 28px; max-width: 560px; }
+
+.stem-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.stem-card {
+  background: var(--card); border-radius: var(--radius); padding: 22px 18px; text-align: center;
+  border: 3px solid var(--line); box-shadow: var(--shadow);
+  text-decoration: none; transition: transform .15s ease;
+}
+.stem-card:hover { transform: translateY(-4px) rotate(-1deg); }
+.stem-card .stem-icon { display: flex; justify-content: center; margin-bottom: 10px; }
+.stem-card h3 { font-size: 20px; margin-bottom: 4px; }
+.stem-card p { margin: 0; font-size: 14px; color: var(--muted); }
+.stem-card.c-blue   { border-color: var(--blue); }
+.stem-card.c-green  { border-color: var(--green); }
+.stem-card.c-orange { border-color: var(--orange-soft); }
+.stem-card.c-purple { border-color: var(--purple); }
+
+
+/* ===== FOOTER ===== */
 .public-layout .site-footer {
-  padding: 18px 5%;
-  background: #292477;
-  color: #ffffff;
+  background: linear-gradient(180deg, var(--blue-dark), var(--navy));
+  color: #fff; border-top: 4px solid var(--yellow);
 }
+.public-layout .footer-inner {
+  max-width: 1180px; margin: 0 auto; padding: 24px 5%;
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;
+}
+.public-layout .footer-logo { height: 64px; width: auto; }
+.public-layout .footer-text { display: flex; flex-direction: column; gap: 4px; font-size: 14px; text-align: right; }
+.public-layout .footer-slogan { color: var(--yellow); font-weight: 800; }
 
-/* Responsive */
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; text-align: center; }
+  .hero p { margin-left: auto; margin-right: auto; }
+  .hero-actions { justify-content: center; }
+  .hero-art { order: -1; }
+  .hero-art img { max-width: 320px; }
+  .stem-grid { grid-template-columns: repeat(2, 1fr); }
+}
 
 @media (max-width: 768px) {
-  .public-layout .header-main {
-    padding: 14px 16px;
-  }
+  .public-layout .header-main { padding: 6px 14px; }
+  .public-layout .brand img { height: 48px; }
+  .public-layout .auth-actions { gap: 6px; }
+  .public-layout .auth-actions .btn { padding: 8px 14px; font-size: 13px; }
+  .public-layout .nav-inner { justify-content: flex-start; overflow-x: auto; padding: 6px 12px; }
+  .public-layout .nav-link { padding: 8px 14px; font-size: 14px; }
+  .public-layout .footer-inner { justify-content: center; text-align: center; }
+  .public-layout .footer-text { text-align: center; }
+}
 
-  .public-layout .brand-name {
-    font-size: 19px;
-  }
-
-  .public-layout .brand-mark {
-    width: 42px;
-    height: 42px;
-  }
-
-  .public-layout .auth-actions {
-    gap: 6px;
-  }
-
-  .public-layout .button {
-    padding: 9px 12px;
-    font-size: 12px;
-  }
-
-  .public-layout .nav-inner {
-    justify-content: flex-start;
-    overflow-x: auto;
-  }
-
-  .public-layout .nav-link {
-    padding: 9px 12px;
-    font-size: 13px;
-  }
+@media (max-width: 600px) {
+  .page-simple h1 { font-size: 26px; }
 }

@@ -1,34 +1,85 @@
-/* ===== GLOBAL RESET ===== */
+/* =================================
+   STEM EDU – DESIGN TOKENS & RESET
+   Màu lấy từ logo: xanh navy, xanh dương, cam, xanh lá, tím, vàng sao
+================================= */
 
-* {
-  box-sizing: border-box;
+:root {
+  --navy: #14275f;
+  --blue-dark: #1b3fa0;
+  --blue: #2f8cf5;
+  --sky: #5cd0ff;
+  --orange: #ff7a00;
+  --orange-soft: #ff9a1f;
+  --yellow: #ffc22e;
+  --green: #5bc236;
+  --purple: #9b30d0;
+
+  --bg: #f2f8ff;
+  --bg-soft: #e6f1ff;
+  --card: #ffffff;
+  --line: #d5e6fb;
+  --text: #14275f;
+  --muted: #5d6f94;
+
+  --radius: 20px;
+  --radius-sm: 14px;
+  --shadow: 0 6px 0 rgba(27, 63, 160, 0.1), 0 10px 24px rgba(27, 63, 160, 0.1);
+  --shadow-sm: 0 3px 0 rgba(27, 63, 160, 0.1);
+
+  --font: var(--font-nunito), 'Segoe UI', Arial, sans-serif;
+  --font-display: var(--font-baloo), var(--font-nunito), 'Segoe UI', Arial, sans-serif;
 }
 
-html {
-  scroll-behavior: smooth;
-}
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
 
 body {
   margin: 0;
   min-width: 320px;
   min-height: 100vh;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #17233d;
-  background: #ffffff;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
 }
 
-button,
-input,
-textarea,
-select {
-  font: inherit;
+h1, h2, h3 {
+  font-family: var(--font-display);
+  line-height: 1.2;
+  margin: 0 0 8px;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
+button, input, textarea, select { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+a { color: inherit; }
+img { max-width: 100%; display: block; }
+
+#root { min-height: 100vh; }
+
+/* Vòng focus rõ ràng cho trẻ và bàn phím */
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+/* Nút dùng chung (public + lms) */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 12px 24px; border: 0; border-radius: 999px;
+  font-weight: 800; font-size: 15px; text-decoration: none; cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.btn:hover { transform: translateY(-2px); }
+.btn:active { transform: translateY(1px); }
+.btn-primary { background: var(--orange); color: #fff; box-shadow: 0 4px 0 #c75b00; }
+.btn-blue    { background: var(--blue-dark); color: #fff; box-shadow: 0 4px 0 var(--navy); }
+.btn-outline { background: #fff; color: var(--blue-dark); border: 2px solid var(--blue-dark); }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
 }
 
-a {
-  color: inherit;
-}
+/* ===== TRANG TRỐNG CÓ MASCOT (dùng ở cả public và LMS) ===== */
+.page-simple { max-width: 900px; margin: 0 auto; padding: 48px 5%; text-align: center; }
+.page-simple h1 { font-size: 34px; color: var(--blue-dark); }
+.page-simple p { color: var(--muted); }
+.mascot-box { display: flex; justify-content: center; margin-bottom: 8px; }

@@ -214,7 +214,7 @@ export default function RegisterForm() {
   return (
     <div className="auth-page">
       <div className="auth-card auth-card-wide">
-        <h1 className="auth-title">Tham gia Mekivo Academy</h1>
+        <h1 className="auth-title">Tham gia STEM EDU</h1>
         <p className="auth-subtitle">Tạo tài khoản để bắt đầu học và theo dõi tiến độ.</p>
 
         <Stepper labels={STEP_LABELS[role]} current={step} />
@@ -355,7 +355,7 @@ export default function RegisterForm() {
             <div className="auth-field">
               <label className="auth-check">
                 <input type="checkbox" checked={form.agree} onChange={(e) => update('agree', e.target.checked)} />
-                <span>Tôi đồng ý với điều khoản sử dụng và chính sách bảo mật của Mekivo Academy.</span>
+                <span>Tôi đồng ý với điều khoản sử dụng và chính sách bảo mật của STEM EDU.</span>
               </label>
               {errors.agree && (
                 <span className="auth-error" role="alert">

@@ -58,7 +58,7 @@ export default function LoginForm() {
     <div className="auth-page">
       <div className="auth-card">
         <h1 className="auth-title">Đăng nhập</h1>
-        <p className="auth-subtitle">Tiếp tục học tại Mekivo Academy.</p>
+        <p className="auth-subtitle">Tiếp tục học tại STEM EDU.</p>
 
         {error && (
           <div className="auth-alert" role="alert">

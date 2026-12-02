@@ -1,12 +1,19 @@
 import Link from 'next/link'
 
+import { RobotHead } from '@/components/common/Icons'
+
 export default function NotFound() {
   return (
-    <section style={{ padding: '64px 5%', textAlign: 'center' }}>
+    <section className="page-simple">
+      <div className="mascot-box">
+        <RobotHead size={110} wink />
+      </div>
       <h1>404 - Không tìm thấy trang</h1>
-      <p>Đường dẫn bạn truy cập không tồn tại.</p>
+      <p>Robot đã tìm khắp nơi nhưng đường dẫn này không tồn tại.</p>
       <p>
-        <Link href="/gioi-thieu">← Về trang chủ</Link>
+        <Link className="btn btn-primary" href="/gioi-thieu">
+          ← Về trang chủ
+        </Link>
       </p>
     </section>
   )

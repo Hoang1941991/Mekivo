@@ -1,5 +1,8 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
+
+import { RobotHead } from '@/components/common/Icons'
 
 import SidebarNav from './SidebarNav'
 
@@ -7,14 +10,15 @@ export default function LMSLayout({ children }: { children: ReactNode }) {
   return (
     <div className="lms-layout">
       <aside className="lms-sidebar">
-        <Link href="/gioi-thieu">
-          <div className="lms-brand">
-            <div className="lms-brand-icon">M</div>
-            <div>
-              <strong>Mekivo Academy</strong>
-              <small>NỀN TẢNG HỌC TẬP LMS</small>
-            </div>
-          </div>
+        <Link href="/gioi-thieu" className="lms-brand" aria-label="STEM EDU – Website giới thiệu">
+          <Image
+            src="/images/logo-stemedu-notag.png"
+            alt="STEM EDU"
+            width={1264}
+            height={482}
+            priority
+          />
+          <small>NỀN TẢNG HỌC TẬP</small>
         </Link>
 
         <div className="sidebar-section">
@@ -29,11 +33,13 @@ export default function LMSLayout({ children }: { children: ReactNode }) {
 
       <div className="lms-main">
         <header className="lms-topbar">
-          <div>LMS - Learning Management System</div>
+          <div className="lms-topbar-title">Góc học tập STEM EDU</div>
 
           <div className="lms-user">
-            <span>🔔</span>
-            <span>H</span>
+            <span className="lms-bell" aria-label="Thông báo">🔔</span>
+            <span className="lms-avatar">
+              <RobotHead size={34} />
+            </span>
             <strong>Hoàng</strong>
           </div>
         </header>

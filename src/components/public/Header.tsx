@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import Link from 'next/link'
 import { Suspense } from 'react'
 
@@ -8,20 +9,22 @@ export default function Header() {
     <header className="site-header">
       {/* KHU VỰC LOGO VÀ TÀI KHOẢN */}
       <div className="header-main">
-        <Link className="brand" href="/gioi-thieu">
-          <span className="brand-mark">✦</span>
-
-          <span className="brand-name">
-            Mekivo <strong>Academy</strong>
-          </span>
+        <Link className="brand" href="/gioi-thieu" aria-label="STEM EDU – Trang chủ">
+          <Image
+            src="/images/logo-stemedu.jpg"
+            alt="STEM EDU – Khơi nguồn sáng tạo, kiến tạo tương lai"
+            width={1280}
+            height={461}
+            priority
+          />
         </Link>
 
         <div className="auth-actions">
-          <Link className="button button-outline" href="/dang-nhap">
+          <Link className="btn btn-outline" href="/dang-nhap">
             Đăng nhập
           </Link>
 
-          <Link className="button button-primary" href="/dang-ky">
+          <Link className="btn btn-primary" href="/dang-ky">
             Đăng ký
           </Link>
         </div>

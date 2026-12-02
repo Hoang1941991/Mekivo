@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 
+import { RobotHead } from '@/components/common/Icons'
+
 export const metadata: Metadata = {
   title: 'Khóa học',
 }
@@ -25,7 +27,10 @@ export default function CoursesPage({
   searchParams: SearchParams
 }) {
   return (
-    <section>
+    <section className="page-simple">
+      <div className="mascot-box">
+        <RobotHead size={96} />
+      </div>
       <Suspense fallback={<h1>Khóa học</h1>}>
         <CourseHeading searchParams={searchParams} />
       </Suspense>
